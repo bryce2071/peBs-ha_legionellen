@@ -1,6 +1,6 @@
 {
   "domain": "legionellen",
-  "name": "Legionellen-Aufheizung",
+  "name": "peBs Legionellen-Aufheizung",
   "after_dependencies": ["logbook", "recorder"],
   "codeowners": ["@bryce2071"],
   "config_flow": true,
