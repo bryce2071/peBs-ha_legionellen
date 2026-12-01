@@ -1,6 +1,6 @@
 # Legionellen-Aufheizung für Home Assistant
 
-[![Prüfen](https://github.com/bryce2071/PeBs_ha_legionellen/actions/workflows/validate.yml/badge.svg)](https://github.com/bryce2071/PeBs_ha_legionellen/actions/workflows/validate.yml)
+[![Prüfen](https://github.com/bryce2071/peBs-ha_legionellen/actions/workflows/validate.yml/badge.svg)](https://github.com/bryce2071/peBs-ha_legionellen/actions/workflows/validate.yml)
 
 Eigene Integration mit Einrichtungsseiten: Sie heizt den Warmwasserspeicher einer
 Wärmepumpe regelmäßig auf 60 °C auf – bevorzugt mit PV-Überschuss, spätestens
@@ -48,7 +48,7 @@ Nach jedem Versuch startet die Automatik frühestens 12 Stunden später wieder.
 ### Über den Marketplace (ab Home Assistant 2026.11) bzw. HACS
 
 1. **Marketplace → Über Link hinzufügen** (bei HACS: ⋮ → Benutzerdefinierte
-   Repositories) und `https://github.com/bryce2071/PeBs_ha_legionellen` mit dem
+   Repositories) und `https://github.com/bryce2071/peBs-ha_legionellen` mit dem
    Typ **Integration** eintragen.
 2. „Legionellen-Aufheizung“ installieren und Home Assistant neu starten.
 3. **Einstellungen → Geräte & Dienste → Integration hinzufügen** und nach
