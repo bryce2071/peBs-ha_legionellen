@@ -187,3 +187,11 @@ löschen) und Home Assistant neu starten.
 ## Lizenz
 
 MIT
+
+## Haftungsausschluss
+
+Privates Hobbyprojekt – kostenlos und ohne Gewähr. Die Nutzung erfolgt auf eigene Gefahr; prüfe Ergebnisse und
+Einstellungen selbst, bevor du dich darauf verlässt. Die Integration steuert die Warmwasserbereitung; sie ersetzt keine fachgerechte
+Wartung und keine Vorgaben zur Trinkwasserhygiene.
+
+*Private hobby project, provided free of charge and without any warranty – use at your own risk.*
